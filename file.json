@@ -1,0 +1,9 @@
+{
+     "name": "Apfel",
+     "money": 110,
+     "items": [
+          "Apple",
+          "Pineapple",
+          "Banana"
+     ]
+}
